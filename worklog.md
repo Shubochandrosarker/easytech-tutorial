@@ -25,7 +25,7 @@ Stage Summary:
 - Agent Browser QA: all views verified (landing → login → dashboard → course → video player → search → profile)
 - API calls: all returning 200, no runtime errors
 - Mobile responsive: 390x844 viewport tested, hamburger menu Sheet works
-- 3 demo accounts available: demo@wpistic.tv/demo (Supporter), member@wpistic.tv/wpistic2026 (VIP), founder@wpistic.tv/founder2026 (Founder)
+ - Historical demo login details removed; credentials must be rotated and test accounts recreated locally.
 - Artifacts: 4 screenshots in /home/z/my-project/download/ (landing, dashboard, video-player, profile, mobile)
 
 Stage Summary:
