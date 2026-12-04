@@ -70,9 +70,7 @@ export default function DashboardPage() {
             )}
           </h1>
           <p className="text-muted-foreground md:text-lg">
-            Ask questions, share guides, watch every course, grab free resources,
-            listen to our podcast and shop our tools with member pricing — the
-            single home for members of the ecosystem.
+            Ask questions, share guides, explore resources, and find out how to test upcoming WPistic releases.
           </p>
           <div className="flex flex-wrap gap-3 pt-2">
             <Button asChild size="lg" className="bg-emerald-500 text-black font-semibold hover:bg-emerald-400">
@@ -99,7 +97,7 @@ export default function DashboardPage() {
         {[
           { href: '/community/new', icon: PlusCircle, label: 'Create a post', desc: 'Questions, guides, discussions' },
           { href: '/courses', icon: GraduationCap, label: 'All courses', desc: 'Free during launch phase' },
-          { href: '/tools', icon: Wrench, label: 'Tools & early access', desc: 'Member pricing on everything' },
+          { href: '/early-access', icon: Wrench, label: 'Tools & early access', desc: 'Free resources, beta invites, and offers' },
           { href: '/podcasts', icon: Podcast, label: 'Podcast', desc: 'Synced from our RSS feed' },
         ].map((item) => (
           <Link
@@ -220,17 +218,15 @@ export default function DashboardPage() {
         <div className="relative z-10 flex flex-col md:flex-row md:items-center gap-4 justify-between">
           <div className="space-y-2 max-w-2xl">
             <div className="inline-flex items-center gap-1.5 text-emerald-300 text-sm font-medium">
-              <Sparkles className="w-4 h-4" /> Launch phase — everything is free
+              <Sparkles className="w-4 h-4" /> Free tools and early access
             </div>
-            <h3 className="text-xl font-semibold">Every course, guide and resource is open</h3>
+            <h3 className="text-xl font-semibold">Get something useful today. Help test what comes next.</h3>
             <p className="text-sm text-muted-foreground">
-              While the community grows, all content is free for every member.
-              What you can already grab today: early access and discounted pricing
-              on every WPISTIC tool — listed on the Tools page.
+              Use the public toolkit and checklists, request a beta invitation, and see current offers.
             </p>
           </div>
           <Button asChild size="lg" className="bg-emerald-500 text-black font-semibold hover:bg-emerald-400 shrink-0">
-            <Link href="/tools">
+            <Link href="/early-access">
               <Wrench className="w-4 h-4 mr-2" /> Browse the toolkit
             </Link>
           </Button>

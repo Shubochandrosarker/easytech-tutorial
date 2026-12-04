@@ -15,3 +15,5 @@
 - Documentation PR #4 merged as `c44f66d8`; it adds the requested project-level `Templates` folder.
 
 This snapshot is evidence at the time stated, not a live status command. Refresh before source operations.
+
+4 December 2026. Public early-access work is isolated on wpistic/community-early-access based on remote main e4e06e6. The canonical local checkout and 291 pre-existing entries were preserved.

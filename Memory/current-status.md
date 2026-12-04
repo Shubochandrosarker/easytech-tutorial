@@ -9,3 +9,5 @@
 - **Live web:** `https://community.wpistic.com/` responded 200. One deployment URL redirects to Vercel sign-in. HTTP response does not establish authenticated product acceptance.
 - **Security:** README demo credential details removed in this local change. Existing work log/history may contain old credential references. The latest local commit says `.env` tracking was stopped and credential rotation was underway; rotation is not verified here.
 - **Open:** local/GitHub source divergence; failed deployment cause; source-to-deployment attribution; production DB recovery; authenticated application flows; secret rotation completion. Jolley is now included as an observation-only 28th project in the central audit catalog.
+
+- **Public early access:** implementation and local verification complete in an isolated review branch. Existing code and deployment remain separated until promotion. See [early-access prep](work-log/2026-12-04/early-access-prep.md).
