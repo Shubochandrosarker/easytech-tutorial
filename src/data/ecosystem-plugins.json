@@ -1,4 +1,4 @@
-﻿[
+[
     {
         "id":  "memberistic",
         "name":  "Memberistic",
@@ -7,7 +7,7 @@
         "productUrl":  "https://www.wordpressistic.com/products/memberistic/",
         "downloadUrl":  "",
         "badge":  "Live checkout",
-        "accentColor":  "#34d399"
+        "accentColor":  "#2dd4bf"
     },
     {
         "id":  "insightistic",
@@ -17,17 +17,17 @@
         "productUrl":  "https://www.wordpressistic.com/products/insightistic/",
         "downloadUrl":  "",
         "badge":  "Free Version",
-        "accentColor":  "#2dd4bf"
+        "accentColor":  "#38bdf8"
     },
     {
         "id":  "bookingistic",
         "name":  "Bookingistic",
-        "tagline":  "Appointment booking, calendar views, automated emails, and payment-ready workflows â€” built for WordPress.",
+        "tagline":  "Appointment booking, calendar views, automated emails, and payment-ready workflows — built for WordPress.",
         "category":  "Booking \u0026 Scheduling",
         "productUrl":  "https://www.wordpressistic.com/products/bookingistic/",
         "downloadUrl":  "https://downloads.wordpress.org/plugin/bookingistic.latest-stable.zip",
         "badge":  "Free WordPress Plugin",
-        "accentColor":  "#38bdf8"
+        "accentColor":  "#a78bfa"
     },
     {
         "id":  "wpistic-contact-form",
@@ -37,7 +37,7 @@
         "productUrl":  "https://www.wordpressistic.com/products/wpistic-contact-form/",
         "downloadUrl":  "",
         "badge":  "Free Version",
-        "accentColor":  "#818cf8"
+        "accentColor":  "#f472b6"
     },
     {
         "id":  "formistic",
@@ -47,7 +47,7 @@
         "productUrl":  "https://www.wordpressistic.com/products/formistic/",
         "downloadUrl":  "",
         "badge":  "Free Version",
-        "accentColor":  "#a78bfa"
+        "accentColor":  "#fb923c"
     },
     {
         "id":  "postistic",
@@ -57,7 +57,7 @@
         "productUrl":  "https://www.wordpressistic.com/products/postistic/",
         "downloadUrl":  "",
         "badge":  "Free Version",
-        "accentColor":  "#fbbf24"
+        "accentColor":  "#facc15"
     },
     {
         "id":  "crmistic",
@@ -67,7 +67,7 @@
         "productUrl":  "https://www.wordpressistic.com/products/crmistic/",
         "downloadUrl":  "",
         "badge":  "Free Version",
-        "accentColor":  "#fb7185"
+        "accentColor":  "#4ade80"
     },
     {
         "id":  "licenseistic",
@@ -77,7 +77,7 @@
         "productUrl":  "https://www.wordpressistic.com/products/licenseistic/",
         "downloadUrl":  "",
         "badge":  "Free Version",
-        "accentColor":  "#f0b429"
+        "accentColor":  "#60a5fa"
     },
     {
         "id":  "wpistic-ai-bridge",
@@ -87,7 +87,7 @@
         "productUrl":  "https://www.wordpressistic.com/products/wpistic-ai-bridge/",
         "downloadUrl":  "",
         "badge":  "Free Version",
-        "accentColor":  "#34d399"
+        "accentColor":  "#2dd4bf"
     },
     {
         "id":  "messageistic",
@@ -97,7 +97,7 @@
         "productUrl":  "https://www.wordpressistic.com/products/messageistic/",
         "downloadUrl":  "",
         "badge":  "Free Version",
-        "accentColor":  "#22d3ee"
+        "accentColor":  "#38bdf8"
     },
     {
         "id":  "ffl-checkout",
@@ -107,7 +107,7 @@
         "productUrl":  "https://www.wordpressistic.com/products/ffl-checkout/",
         "downloadUrl":  "",
         "badge":  "Free Version",
-        "accentColor":  "#f97316"
+        "accentColor":  "#a78bfa"
     },
     {
         "id":  "wpistic-tools-hub",
@@ -117,7 +117,7 @@
         "productUrl":  "https://www.wordpressistic.com/products/wpistic-tools-hub/",
         "downloadUrl":  "",
         "badge":  "Free Version",
-        "accentColor":  "#a3e635"
+        "accentColor":  "#f472b6"
     },
     {
         "id":  "chatbotistic",
@@ -127,7 +127,7 @@
         "productUrl":  "https://www.wordpressistic.com/products/chatbotistic/",
         "downloadUrl":  "",
         "badge":  "Free Version",
-        "accentColor":  "#c084fc"
+        "accentColor":  "#fb923c"
     },
     {
         "id":  "schedulistic",
@@ -137,7 +137,7 @@
         "productUrl":  "https://www.wordpressistic.com/products/schedulistic/",
         "downloadUrl":  "",
         "badge":  "Free Version",
-        "accentColor":  "#60a5fa"
+        "accentColor":  "#facc15"
     },
     {
         "id":  "mailistic",
@@ -147,7 +147,7 @@
         "productUrl":  "https://www.wordpressistic.com/products/mailistic/",
         "downloadUrl":  "",
         "badge":  "Free Version",
-        "accentColor":  "#f472b6"
+        "accentColor":  "#4ade80"
     },
     {
         "id":  "verifyistic",
@@ -157,26 +157,26 @@
         "productUrl":  "https://www.wordpressistic.com/products/verifyistic/",
         "downloadUrl":  "",
         "badge":  "Free Version",
-        "accentColor":  "#4ade80"
+        "accentColor":  "#60a5fa"
     },
     {
         "id":  "seoistic",
-        "name":  "SEOISTIC",
+        "name":  "SEOISTIC - Modern WordPress SEO and AI Visibility",
         "tagline":  "Modern WordPress SEO, AEO, GEO and AI visibility workflow.",
         "category":  "SEO",
         "productUrl":  "https://www.wordpressistic.com/products/seoistic/",
         "downloadUrl":  "",
         "badge":  "Free",
-        "accentColor":  "#10b981"
+        "accentColor":  "#2dd4bf"
     },
     {
         "id":  "insightistic-wp-plugin",
-        "name":  "Insightistic â€” WordPress Plugin",
-        "tagline":  "The official Insightistic plugin: GA4, Search Console, WooCommerce insights, AI summaries and client reports for WordPress sites.",
+        "name":  "Insightistic — WordPress Plugin",
+        "tagline":  "The official free Insightistic analytics plugin — GA4, Search Console and WooCommerce insights in wp-admin.",
         "category":  "Analytics",
         "productUrl":  "https://www.wordpressistic.com/products/insightistic/",
         "downloadUrl":  "",
-        "badge":  "Official Â· Free",
-        "accentColor":  "#a78bfa"
+        "badge":  "Free WordPress Plugin",
+        "accentColor":  "#2dd4bf"
     }
 ]
