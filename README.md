@@ -46,20 +46,16 @@ npm run dev
 
 Open http://localhost:3000
 
-### Demo accounts (from seed)
+### Local test accounts
 
-| Role | Email | Password | Tier |
-|---|---|---|---|
-| Admin | `admin@jolley.tv` | `Admin@2026` (or `SEED_ADMIN_PASSWORD`) | PREMIUM |
-| Creator | `creator@jolley.tv` | `Creator@2026` | PREMIUM |
-| Premium member | `rahul@jolley.tv` | `Member@2026` | PREMIUM |
-| Free member | `lena@jolley.tv` | `Member@2026` | FREE |
+Do not publish or reuse shared demo credentials. Create disposable local accounts for development. The seed administrator password must be supplied through `SEED_ADMIN_PASSWORD`; never seed a production database with demo accounts or a shared password. Rotate any credentials previously distributed in documentation or history.
+
 
 ---
 
 ## Deploy to Vercel
 
-The repo is pre-configured: `vercel.json` builds with the **PostgreSQL schema** (`prisma/schema.postgres.prisma`) and runs `prisma db push` so tables are created automatically on first deploy.
+The repo’s `vercel.json` currently builds with the **PostgreSQL schema** (`prisma/schema.postgres.prisma`) and runs `prisma db push` during deployment. This can change the production schema and must be reviewed as a release operation; a successful build is not a substitute for a tested backup, migration plan, and restore path. Do not promote a schema change until those safeguards are verified.
 
 ### Step 1 â€” Create a PostgreSQL database
 
@@ -100,21 +96,9 @@ Click **Deploy**. The build automatically:
 2. Creates all tables via `prisma db push`
 3. Builds the Next.js app
 
-### Step 5 â€” Seed production content (optional)
+### Step 5 — Production administrator setup
 
-To create the production admin account on your live database, run locally against the production DB:
-
-```bash
-# Point at your production database
-DATABASE_URL="postgres://..." npx prisma db push --schema prisma/schema.postgres.prisma
-
-# Seed demo content (includes the admin login)
-DATABASE_URL="postgres://..." SEED_ADMIN_PASSWORD="YourStrongPassword" npm run db:seed
-```
-
-Then sign in at `https://your-app.vercel.app/login` with `admin@<your-domain>` â€” the seed uses `admin@jolley.tv`; change the email in `scripts/seed.ts` before seeding production, or promote your own account: register normally â†’ in DB/panel set role to `ADMIN`.
-
----
+Do not run the development seed script against a production database. Create an administrator through the approved production account workflow using a unique identity, and verify access with the site owner. Never copy demo accounts or credentials into production. Any first-time data initialization requires a reviewed, authorized plan, a verified backup, and a tested recovery path.
 
 ## Architecture
 
