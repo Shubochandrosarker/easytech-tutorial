@@ -1,0 +1,234 @@
+
+// JOLLEY COMMUNITY — model definitions (kept in sync with prisma/schema.prisma, which holds the canonical copy)
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id            String   @id @default(cuid())
+  name          String
+  email         String   @unique
+  emailVerified DateTime?
+  image         String?
+  passwordHash  String?
+  role          String   @default("USER") // USER | CREATOR | ADMIN
+  bio           String?
+  coverImage    String? // profile cover image URL (Vercel Blob)
+  headline      String? // short tagline shown under the display name
+  location      String?
+  website       String?
+  socials       Json? // e.g. { "twitter": "https://x.com/...", "github": "..." }
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  media        Media[]
+  posts        Post[]
+  comments     Comment[]
+  courses      Course[]
+  resources    Resource[]
+  enrollment   Enrollment[]
+  subscriptions Subscription[]
+  orders       Order[]
+}
+
+// A subscription = the member is paying for ANY product in the WPISTIC ecosystem
+// (SaaS, plugin, tool). Active subscription => PREMIUM member.
+model Subscription {
+  id               String    @id @default(cuid())
+  userId           String
+  user             User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  plan             String // e.g. "WPISTIC SaaS Pro", "Plugin Bundle", "Tools Suite"
+  status           String    @default("ACTIVE") // ACTIVE | EXPIRED | CANCELLED
+  provider         String    @default("manual") // manual | stripe | paddle
+  currentPeriodEnd DateTime?
+  createdAt        DateTime  @default(now())
+
+  @@index([userId])
+}
+
+model Post {
+  id           String   @id @default(cuid())
+  title        String
+  content      String
+  type         String   @default("DISCUSSION") // QUESTION | GUIDE | DISCUSSION
+  category     String   @default("General") // General | SaaS | Plugins | Tools | Tutorials | Ecosystem
+  mediaType    String   @default("NONE") // NONE | VIDEO | AUDIO | IMAGE
+  mediaUrl     String?
+  thumbnailUrl String?
+  isPremium    Boolean  @default(false) // premium-members-only post
+  pinned       Boolean  @default(false)
+  authorId     String
+  author       User     @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  comments     Comment[]
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([type])
+  @@index([category])
+  @@index([authorId])
+}
+
+model Comment {
+  id        String   @id @default(cuid())
+  content   String
+  postId    String
+  post      Post     @relation(fields: [postId], references: [id], onDelete: Cascade)
+  authorId  String
+  author    User     @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  createdAt DateTime @default(now())
+
+  @@index([postId])
+}
+
+model Course {
+  id          String   @id @default(cuid())
+  title       String
+  description String
+  season      String? // e.g. "Season 1"
+  level       String   @default("all") // beginner | intermediate | advanced | all
+  thumbnail   String?
+  isPremium   Boolean  @default(true)
+  isPublished Boolean  @default(false)
+  authorId    String
+  author      User     @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  lessons     Lesson[]
+  enrollments Enrollment[]
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model Lesson {
+  id            String  @id @default(cuid())
+  courseId      String
+  course        Course  @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  title         String
+  description   String?
+  videoUrl      String
+  duration      Int     @default(0) // seconds
+  order         Int     @default(1)
+  notes         String?
+  isFreePreview Boolean @default(false)
+
+  @@index([courseId])
+}
+
+model Resource {
+  id           String   @id @default(cuid())
+  title        String
+  content      String // article / tip body (markdown)
+  type         String   @default("ARTICLE") // TIP | GUIDE | ARTICLE | VIDEO
+  category     String   @default("General")
+  videoUrl     String? // for VIDEO resources
+  thumbnailUrl String?
+  isPremium    Boolean  @default(false)
+  authorId     String
+  author       User     @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@index([type])
+}
+
+// Podcast episodes synced from the show's RSS feed (the feed Spotify uses).
+model Episode {
+  id          String   @id @default(cuid())
+  guid        String   @unique
+  title       String
+  audioUrl    String
+  spotifyUrl  String?
+  description String?
+  imageUrl    String?
+  duration    Int      @default(0) // seconds
+  pubDate     DateTime
+  createdAt   DateTime @default(now())
+}
+
+model Setting {
+  key   String @id
+  value String
+}
+
+model Enrollment {
+  id               String   @id @default(cuid())
+  userId           String
+  user             User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  courseId         String
+  course           Course   @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  completedLessons String   @default("[]") // JSON array of lesson ids
+  createdAt        DateTime @default(now())
+  updatedAt        DateTime @updatedAt
+
+  @@unique([userId, courseId])
+}
+
+// WPISTIC ecosystem tools (SaaS, plugins, tools) listed in the community.
+// Members always pay memberPrice; earlyAccess tools can be purchased before
+// public release.
+model Tool {
+  id              String    @id @default(cuid())
+  name            String
+  slug            String    @unique
+  tagline         String
+  description     String
+  category        String    @default("SAAS") // SAAS | PLUGIN | TOOL
+  icon            String? // emoji icon
+  imageUrl        String?
+  regularPrice    Float
+  memberPrice    Float // discounted price for community members
+  earlyAccess     Boolean   @default(false)
+  earlyAccessNote String?
+  releaseDate     DateTime?
+  status          String    @default("AVAILABLE") // AVAILABLE | COMING_SOON
+  isPublished     Boolean   @default(true)
+  order           Int       @default(1)
+  createdAt       DateTime  @default(now())
+
+  orders          Order[]
+
+  @@index([category])
+}
+
+// Orders created by the community checkout. Prices and discounts are always
+// computed server-side. Payment provider is pluggable: the built-in "demo"
+// gateway marks orders PAID instantly; connect Stripe/Paddle in production.
+model Order {
+  id        String    @id @default(cuid())
+  reference String    @unique // e.g. JL-7KQ2M8
+  userId    String
+  user      User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  toolId    String
+  tool      Tool      @relation(fields: [toolId], references: [id], onDelete: Cascade)
+  quantity  Int       @default(1)
+  unitPrice Float
+  amount    Float
+  discount  Float     @default(0) // amount saved vs regular price
+  status    String    @default("PENDING") // PENDING | PAID | CANCELLED
+  method    String? // demo_card | demo_wallet | stripe | paddle
+  paidAt    DateTime?
+  createdAt DateTime  @default(now())
+
+  @@index([userId])
+  @@index([toolId])
+}
+
+// Uploaded profile media (avatar / cover). Primary storage is Vercel Blob
+// when BLOB_READ_WRITE_TOKEN is configured; when it is not, uploads fall
+// back to this table (base64 payload served via GET /api/media/[id]) so the
+// feature never hard-depends on a dashboard-only token.
+model Media {
+  id        String   @id @default(cuid())
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  kind      String // avatar | cover
+  mime      String
+  size      Int
+  data      String // base64 payload (DB fallback storage only)
+  createdAt DateTime @default(now())
+
+  @@index([userId])
+}

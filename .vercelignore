@@ -1,0 +1,3 @@
+# Never upload local secrets with CLI deploys (added 2026-12-04 during auth fix)
+.env
+.env.*

@@ -1,0 +1,182 @@
+﻿[
+    {
+        "id":  "memberistic",
+        "name":  "Memberistic",
+        "tagline":  "Memberships, plans, billing and protected member workflows for WordPress.",
+        "category":  "Memberships",
+        "productUrl":  "https://www.wordpressistic.com/products/memberistic/",
+        "downloadUrl":  "",
+        "badge":  "Live checkout",
+        "accentColor":  "#34d399"
+    },
+    {
+        "id":  "insightistic",
+        "name":  "Insightistic",
+        "tagline":  "WordPress analytics, WooCommerce insights, AI summaries and client reports.",
+        "category":  "Analytics",
+        "productUrl":  "https://www.wordpressistic.com/products/insightistic/",
+        "downloadUrl":  "",
+        "badge":  "Free Version",
+        "accentColor":  "#2dd4bf"
+    },
+    {
+        "id":  "bookingistic",
+        "name":  "Bookingistic",
+        "tagline":  "Appointment booking, calendar views, automated emails, and payment-ready workflows â€” built for WordPress.",
+        "category":  "Booking \u0026 Scheduling",
+        "productUrl":  "https://www.wordpressistic.com/products/bookingistic/",
+        "downloadUrl":  "https://downloads.wordpress.org/plugin/bookingistic.latest-stable.zip",
+        "badge":  "Free WordPress Plugin",
+        "accentColor":  "#38bdf8"
+    },
+    {
+        "id":  "wpistic-contact-form",
+        "name":  "WPistic Contact Form",
+        "tagline":  "Form builder, lead capture, notifications and CRM-ready submissions.",
+        "category":  "Forms",
+        "productUrl":  "https://www.wordpressistic.com/products/wpistic-contact-form/",
+        "downloadUrl":  "",
+        "badge":  "Free Version",
+        "accentColor":  "#818cf8"
+    },
+    {
+        "id":  "formistic",
+        "name":  "Formistic",
+        "tagline":  "Advanced forms, lead inbox, AI replies, analytics and automation-ready submissions.",
+        "category":  "Forms",
+        "productUrl":  "https://www.wordpressistic.com/products/formistic/",
+        "downloadUrl":  "",
+        "badge":  "Free Version",
+        "accentColor":  "#a78bfa"
+    },
+    {
+        "id":  "postistic",
+        "name":  "Postistic",
+        "tagline":  "AI-assisted publishing, content scheduling, imports, SEO fields and content operations.",
+        "category":  "Publishing",
+        "productUrl":  "https://www.wordpressistic.com/products/postistic/",
+        "downloadUrl":  "",
+        "badge":  "Free Version",
+        "accentColor":  "#fbbf24"
+    },
+    {
+        "id":  "crmistic",
+        "name":  "CRMistic",
+        "tagline":  "Leads, customers, pipeline, tasks, automation and reporting inside WordPress.",
+        "category":  "CRM",
+        "productUrl":  "https://www.wordpressistic.com/products/crmistic/",
+        "downloadUrl":  "",
+        "badge":  "Free Version",
+        "accentColor":  "#fb7185"
+    },
+    {
+        "id":  "licenseistic",
+        "name":  "Licenseistic",
+        "tagline":  "License keys, activations, entitlement checks, renewals and customer dashboards.",
+        "category":  "Licensing",
+        "productUrl":  "https://www.wordpressistic.com/products/licenseistic/",
+        "downloadUrl":  "",
+        "badge":  "Free Version",
+        "accentColor":  "#f0b429"
+    },
+    {
+        "id":  "wpistic-ai-bridge",
+        "name":  "WordPressistic AI Bridge",
+        "tagline":  "Signed AI gateway proxy, agent chat, brain training and secure AI request handling.",
+        "category":  "AI",
+        "productUrl":  "https://www.wordpressistic.com/products/wpistic-ai-bridge/",
+        "downloadUrl":  "",
+        "badge":  "Free Version",
+        "accentColor":  "#34d399"
+    },
+    {
+        "id":  "messageistic",
+        "name":  "Messageistic",
+        "tagline":  "SMS and customer messaging with provider support, notifications and conversation routing.",
+        "category":  "Messaging",
+        "productUrl":  "https://www.wordpressistic.com/products/messageistic/",
+        "downloadUrl":  "",
+        "badge":  "Free Version",
+        "accentColor":  "#22d3ee"
+    },
+    {
+        "id":  "ffl-checkout",
+        "name":  "FFL Checkout",
+        "tagline":  "WooCommerce checkout workflow for FFL dealer selection and compliance-aware order handoff.",
+        "category":  "eCommerce",
+        "productUrl":  "https://www.wordpressistic.com/products/ffl-checkout/",
+        "downloadUrl":  "",
+        "badge":  "Free Version",
+        "accentColor":  "#f97316"
+    },
+    {
+        "id":  "wpistic-tools-hub",
+        "name":  "WPistic Tools Hub",
+        "tagline":  "30 branded SEO, AI and business tools with quotas, reports, exports and account-based access.",
+        "category":  "Tools",
+        "productUrl":  "https://www.wordpressistic.com/products/wpistic-tools-hub/",
+        "downloadUrl":  "",
+        "badge":  "Free Version",
+        "accentColor":  "#a3e635"
+    },
+    {
+        "id":  "chatbotistic",
+        "name":  "ChatBotistic",
+        "tagline":  "AI support and sales chatbot trained on your business knowledge.",
+        "category":  "AI",
+        "productUrl":  "https://www.wordpressistic.com/products/chatbotistic/",
+        "downloadUrl":  "",
+        "badge":  "Free Version",
+        "accentColor":  "#c084fc"
+    },
+    {
+        "id":  "schedulistic",
+        "name":  "Schedulistic",
+        "tagline":  "Scheduling, appointments, team availability, shifts, routing and reminders.",
+        "category":  "Scheduling",
+        "productUrl":  "https://www.wordpressistic.com/products/schedulistic/",
+        "downloadUrl":  "",
+        "badge":  "Free Version",
+        "accentColor":  "#60a5fa"
+    },
+    {
+        "id":  "mailistic",
+        "name":  "Mailistic",
+        "tagline":  "Broadcast email, drip campaigns, WordPress-powered segmentation and branded emails.",
+        "category":  "Email",
+        "productUrl":  "https://www.wordpressistic.com/products/mailistic/",
+        "downloadUrl":  "",
+        "badge":  "Free Version",
+        "accentColor":  "#f472b6"
+    },
+    {
+        "id":  "verifyistic",
+        "name":  "Verifyistic",
+        "tagline":  "Verification workflows, proof collection, review status and trust operations.",
+        "category":  "Security",
+        "productUrl":  "https://www.wordpressistic.com/products/verifyistic/",
+        "downloadUrl":  "",
+        "badge":  "Free Version",
+        "accentColor":  "#4ade80"
+    },
+    {
+        "id":  "seoistic",
+        "name":  "SEOISTIC",
+        "tagline":  "Modern WordPress SEO, AEO, GEO and AI visibility workflow.",
+        "category":  "SEO",
+        "productUrl":  "https://www.wordpressistic.com/products/seoistic/",
+        "downloadUrl":  "",
+        "badge":  "Free",
+        "accentColor":  "#10b981"
+    },
+    {
+        "id":  "insightistic-wp-plugin",
+        "name":  "Insightistic â€” WordPress Plugin",
+        "tagline":  "The official Insightistic plugin: GA4, Search Console, WooCommerce insights, AI summaries and client reports for WordPress sites.",
+        "category":  "Analytics",
+        "productUrl":  "https://www.wordpressistic.com/products/insightistic/",
+        "downloadUrl":  "",
+        "badge":  "Official Â· Free",
+        "accentColor":  "#a78bfa"
+    }
+]

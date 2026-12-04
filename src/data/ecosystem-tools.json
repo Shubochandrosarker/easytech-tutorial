@@ -1,0 +1,272 @@
+[
+  {
+    "slug": "meta-tag-generator",
+    "name": "Meta Tag Generator",
+    "description": "Generate clean meta title, description, OG, and Twitter card tags.",
+    "category": "SEO",
+    "url": "https://www.wordpressistic.com/tools/meta-tag-generator/",
+    "hasAI": false,
+    "isReport": false
+  },
+  {
+    "slug": "robots-generator",
+    "name": "Robots.txt Generator",
+    "description": "Build a Google-safe robots.txt with sitemap link, AI-bot blocking, and crawl rules.",
+    "category": "SEO",
+    "url": "https://www.wordpressistic.com/tools/robots-generator/",
+    "hasAI": false,
+    "isReport": false
+  },
+  {
+    "slug": "sitemap-generator",
+    "name": "XML Sitemap Generator",
+    "description": "Generate a clean XML sitemap from a list of URLs.",
+    "category": "SEO",
+    "url": "https://www.wordpressistic.com/tools/sitemap-generator/",
+    "hasAI": false,
+    "isReport": false
+  },
+  {
+    "slug": "sitemap-scanner",
+    "name": "Sitemap Scanner",
+    "description": "Paste a sitemap URL to map a site's structure. Follows sitemap-index files and groups URLs by type.",
+    "category": "SEO",
+    "url": "https://www.wordpressistic.com/tools/sitemap-scanner/",
+    "hasAI": false,
+    "isReport": false
+  },
+  {
+    "slug": "schema-generator",
+    "name": "Schema Generator",
+    "description": "Generate JSON-LD schema for Article, FAQ, Service, Product, BreadcrumbList.",
+    "category": "SEO",
+    "url": "https://www.wordpressistic.com/tools/schema-generator/",
+    "hasAI": false,
+    "isReport": false
+  },
+  {
+    "slug": "seo-audit",
+    "name": "SEO Audit",
+    "description": "Crawl any URL and audit on-page SEO, schema coverage, headings, alt text.",
+    "category": "SEO",
+    "url": "https://www.wordpressistic.com/tools/seo-audit/",
+    "hasAI": false,
+    "isReport": true
+  },
+  {
+    "slug": "page-speed-checker",
+    "name": "Page Speed Checker",
+    "description": "Lighthouse-grade Core Web Vitals report with fix priorities.",
+    "category": "Performance",
+    "url": "https://www.wordpressistic.com/tools/page-speed-checker/",
+    "hasAI": false,
+    "isReport": true
+  },
+  {
+    "slug": "website-audit",
+    "name": "Website Audit",
+    "description": "Combined SEO + speed + infrastructure audit in one branded report.",
+    "category": "SEO",
+    "url": "https://www.wordpressistic.com/tools/website-audit/",
+    "hasAI": false,
+    "isReport": true
+  },
+  {
+    "slug": "htaccess-generator",
+    "name": ".htaccess Generator",
+    "description": "Speed, security, redirects, gzip, browser caching — production-ready.",
+    "category": "Performance",
+    "url": "https://www.wordpressistic.com/tools/htaccess-generator/",
+    "hasAI": false,
+    "isReport": false
+  },
+  {
+    "slug": "keyword-generator",
+    "name": "Keyword Generator",
+    "description": "Intent-aware keyword clusters: commercial, AEO question, long-tail.",
+    "category": "SEO",
+    "url": "https://www.wordpressistic.com/tools/keyword-generator/",
+    "hasAI": false,
+    "isReport": false
+  },
+  {
+    "slug": "invoice-generator",
+    "name": "Invoice Generator",
+    "description": "Generate a clean, branded invoice from line items. Download as PDF, DOCX or HTML.",
+    "category": "Business",
+    "url": "https://www.wordpressistic.com/tools/invoice-generator/",
+    "hasAI": false,
+    "isReport": false
+  },
+  {
+    "slug": "email-signature",
+    "name": "Email Signature Maker",
+    "description": "Build a clean, on-brand email signature. Paste into Gmail / Outlook / Apple Mail.",
+    "category": "Business",
+    "url": "https://www.wordpressistic.com/tools/email-signature/",
+    "hasAI": false,
+    "isReport": false
+  },
+  {
+    "slug": "qr-code",
+    "name": "QR Code Generator",
+    "description": "Generate a high-resolution QR code for any URL or text. PNG download.",
+    "category": "Productivity",
+    "url": "https://www.wordpressistic.com/tools/qr-code/",
+    "hasAI": false,
+    "isReport": false
+  },
+  {
+    "slug": "password-generator",
+    "name": "Password Generator",
+    "description": "Cryptographically-random passwords with strength + entropy report.",
+    "category": "Security",
+    "url": "https://www.wordpressistic.com/tools/password-generator/",
+    "hasAI": false,
+    "isReport": false
+  },
+  {
+    "slug": "utm-builder",
+    "name": "UTM Link Builder",
+    "description": "Tag URLs with UTM parameters and export per-channel variants as CSV.",
+    "category": "Productivity",
+    "url": "https://www.wordpressistic.com/tools/utm-builder/",
+    "hasAI": false,
+    "isReport": false
+  },
+  {
+    "slug": "ai-paragraph-rewriter",
+    "name": "AI Paragraph Rewriter",
+    "description": "Rewrite paragraphs in your brand voice. AEO-optimized output.",
+    "category": "AI",
+    "url": "https://www.wordpressistic.com/tools/ai-paragraph-rewriter/",
+    "hasAI": true,
+    "isReport": false
+  },
+  {
+    "slug": "ai-meta-description",
+    "name": "AI Meta Description",
+    "description": "5 punchy meta descriptions in your brand voice with the keyword woven in.",
+    "category": "AI",
+    "url": "https://www.wordpressistic.com/tools/ai-meta-description/",
+    "hasAI": true,
+    "isReport": false
+  },
+  {
+    "slug": "ai-blog-titles",
+    "name": "AI Blog Title Generator",
+    "description": "10 click-worthy, SEO-aware blog titles in mixed formats.",
+    "category": "AI",
+    "url": "https://www.wordpressistic.com/tools/ai-blog-titles/",
+    "hasAI": true,
+    "isReport": false
+  },
+  {
+    "slug": "ai-schema-builder",
+    "name": "AI Schema Builder",
+    "description": "AI fills the schema fields from a brief. Output is validated JSON-LD.",
+    "category": "AI",
+    "url": "https://www.wordpressistic.com/tools/ai-schema-builder/",
+    "hasAI": true,
+    "isReport": false
+  },
+  {
+    "slug": "ai-email-subjects",
+    "name": "AI Email Subject Generator",
+    "description": "10 cold-email or newsletter subject lines tuned for opens.",
+    "category": "AI",
+    "url": "https://www.wordpressistic.com/tools/ai-email-subjects/",
+    "hasAI": true,
+    "isReport": false
+  },
+  {
+    "slug": "ai-social-caption-generator",
+    "name": "AI Social Caption Generator",
+    "description": "Generate campaign-ready captions for Facebook, LinkedIn, Instagram, X and Threads.",
+    "category": "AI",
+    "url": "https://www.wordpressistic.com/tools/ai-social-caption-generator/",
+    "hasAI": true,
+    "isReport": false
+  },
+  {
+    "slug": "ai-ad-copy-generator",
+    "name": "AI Ad Copy Generator",
+    "description": "Write paid-social ad angles, headlines, primary text and CTAs from one brief.",
+    "category": "AI",
+    "url": "https://www.wordpressistic.com/tools/ai-ad-copy-generator/",
+    "hasAI": true,
+    "isReport": false
+  },
+  {
+    "slug": "ai-landing-page-copy",
+    "name": "AI Landing Page Copy",
+    "description": "Generate a full hero, benefits, proof, FAQ and CTA structure for a campaign landing page.",
+    "category": "AI",
+    "url": "https://www.wordpressistic.com/tools/ai-landing-page-copy/",
+    "hasAI": true,
+    "isReport": false
+  },
+  {
+    "slug": "ai-product-description",
+    "name": "AI Product Description",
+    "description": "Turn plugin features into premium marketplace copy with benefits and short bullets.",
+    "category": "AI",
+    "url": "https://www.wordpressistic.com/tools/ai-product-description/",
+    "hasAI": true,
+    "isReport": false
+  },
+  {
+    "slug": "ai-faq-generator",
+    "name": "AI FAQ Generator",
+    "description": "Create answer-engine-ready FAQs for product, service and campaign pages.",
+    "category": "AI",
+    "url": "https://www.wordpressistic.com/tools/ai-faq-generator/",
+    "hasAI": true,
+    "isReport": false
+  },
+  {
+    "slug": "ai-email-sequence",
+    "name": "AI Email Sequence Builder",
+    "description": "Draft a 3-email nurture sequence for free-account signups, offers and campaigns.",
+    "category": "AI",
+    "url": "https://www.wordpressistic.com/tools/ai-email-sequence/",
+    "hasAI": true,
+    "isReport": false
+  },
+  {
+    "slug": "ai-hook-generator",
+    "name": "AI Hook Generator",
+    "description": "Generate scroll-stopping hooks for reels, ads, posts and landing hero copy.",
+    "category": "AI",
+    "url": "https://www.wordpressistic.com/tools/ai-hook-generator/",
+    "hasAI": true,
+    "isReport": false
+  },
+  {
+    "slug": "ai-video-script",
+    "name": "AI Short Video Script",
+    "description": "Create short-form video scripts with hook, scenes, captions and CTA.",
+    "category": "AI",
+    "url": "https://www.wordpressistic.com/tools/ai-video-script/",
+    "hasAI": true,
+    "isReport": false
+  },
+  {
+    "slug": "ai-image-prompt-generator",
+    "name": "AI Image Prompt Generator",
+    "description": "Create branded image-generation prompts for ads, blog covers and social posts.",
+    "category": "AI",
+    "url": "https://www.wordpressistic.com/tools/ai-image-prompt-generator/",
+    "hasAI": true,
+    "isReport": false
+  },
+  {
+    "slug": "ai-brand-voice-kit",
+    "name": "AI Brand Voice Kit",
+    "description": "Generate tone rules, phrases, do/don't examples and reusable prompts for campaigns.",
+    "category": "AI",
+    "url": "https://www.wordpressistic.com/tools/ai-brand-voice-kit/",
+    "hasAI": true,
+    "isReport": false
+  }
+]
