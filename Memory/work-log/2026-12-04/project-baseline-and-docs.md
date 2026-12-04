@@ -19,6 +19,14 @@
 - Documentation content and structural checks remain to be performed after all edits.
 - Build/lint/application workflows were not run in this documentation pass.
 
+## Standing reconciliation follow-up · 12:25 Asia/Dhaka
+
+1. Registered Jolley Community as the 28th project for daily evidence collection, with its checkout observation-only (zero managed checkouts), GitHub repo, draft documentation PR, Vercel project, and three public routes.
+2. Ran the standing refresh: 28 projects, 57 GitHub repositories, 22 VPS containers, and 77 public endpoints checked. All 3 configured Jolley routes returned HTTP 200; the Vercel production target reports READY with exact source SHA still UNKNOWN.
+3. The refresh observed draft PR #2 as OPEN, mergeable, with no check rollup reported. Preserved the dated manual baseline as `Docs/GALAXY-AUDIT-2026-12-04.md` while allowing the generated latest evidence to occupy `Docs/RECONCILIATION-LATEST.md`.
+
+No app build/tests, authenticated production actions, or deployments were run.
+
 ## Remaining
 
 - Reconcile current production deployment to an exact GitHub source SHA.
