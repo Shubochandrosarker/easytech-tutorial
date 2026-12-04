@@ -1,15 +1,14 @@
 # Git status snapshot
 
-**Observed:** 2026-12-04 Asia/Dhaka
+**Observed:** 2026-12-04 12:30 Asia/Dhaka
 
 - Repository: `Shubochandrosarker/jolley-community`
 - Default branch: `main`
-- Current local branch/HEAD: `main` / `0c96f27`
-- Current GitHub default SHA: `47b028ba343eb783c17dd8666b46d6b909611cc3`
-- Latest local commit: security change to stop tracking `.env`; its message notes credential rotation was in progress.
-- Pre-existing dirty paths observed before this documentation work: 281. They include application source, configuration, deleted bundled skill files, and new files. Preserve them; do not reset, clean, stash, or bulk-stage.
-- Current remote relationship: local checkout is behind/divergent from GitHub default; do not infer safe fast-forward from this snapshot.
-- GitHub PR #1 is merged. No GitHub release is published.
-- Draft documentation PR #2 is open from `codex/galaxy-project-docs-2026-12-04`, head `d8ff420acb12faaa04f72504d8b5d680b339cec7`, merge state clean. No checks are configured/reported for that branch yet. Do not treat it as merged.
+- GitHub default SHA: `484c092d58151be981f7dae6c0691927ce10d3a2`
+- Documentation PR #2 merged on 2026-12-04; merge commit `484c092d`. No CI checks were reported.
+- Canonical local checkout: `main` / `0c96f2753efe3315c9c939f5f564acc1abb32709`; latest status count is 290 entries.
+- There were 281 pre-existing dirty paths before the documentation additions. Preserve them; do not reset, clean, stash, or bulk-stage.
+- The local checkout has no Git remote configured. A separate clean GitHub clone was used only to prepare this status reconciliation. No source synchronization was performed.
+- GitHub PR #1 and #2 are merged. No GitHub release is published.
 
-This snapshot is evidence at the time stated, not a live status command. Refresh before source operations.
+This snapshot records observed evidence, not a live status command. Refresh before source operations.
