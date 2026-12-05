@@ -20,3 +20,7 @@
 - Deployed source SHA, production database backup/restore, database migration safety, and failure causes for recent deployments.
 
 Do not call the product production-ready until the release and workflow checks are completed with safe test data and an approved staging environment.
+
+## 4 December 2026 · Public early-access review
+
+The isolated early-access branch adds public tools, checklists, and separate requests for beta and offer updates. Local production compile, changed-route types, and public browser verification passed. Production remains on its prior Vercel deployment.
